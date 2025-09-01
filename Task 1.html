@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Landing Page</title>
+  <style>
+    * {
+      margin:0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      line-height: 1.6;
+      color: #333;
+    }
+
+    header {
+      background: #4f46e5;
+      color: white;
+      padding: 1.5rem 2.5rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    header h1 {
+      font-size: 1.5rem;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 1.5rem;
+      font-weight: 500;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 4rem 2rem;
+    }
+
+    .hero h2 {
+      font-size: 2.5rem;
+      margin-bottom: 1rem;
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      margin-bottom: 2rem;
+    }
+
+    .btn {
+      background: #4f46e5;
+      color: white;
+      padding: 0.75rem 1.5rem;
+      border: none;
+      border-radius: 8px;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    .btn:hover {
+      background: #4338ca;
+    }
+
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 2rem;
+      padding: 4rem 2rem;
+      background: #fff;
+    }
+
+    .feature {
+      background: #f3f4f6;
+      padding: 2rem;
+      border-radius: 10px;
+      text-align: center;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    }
+
+    .feature h3 {
+      margin-bottom: 1rem;
+      color: #4f46e5;
+    }
+
+    footer {
+      background: #111827;
+      color: white;
+      text-align: center;
+      padding: 1.25rem;
+    }
+
+    footer p {
+      font-size: 1rem;
+    }
+
+    /* --- LOGIN PAGE --- */
+    .login-page {
+      display: none;  
+      height: 100vh;
+      background: #f9fafb;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .login-box {
+      background: white;
+      padding: 2rem;
+      border-radius: 12px;
+      box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+      width: 100%;
+      max-width: 400px;
+      text-align: center;
+    }
+
+    .login-box h2 {
+      margin-bottom: 1.5rem;
+      color: #4f46e5;
+    }
+
+    .login-box input {
+      width: 100%;
+      padding: 0.75rem;
+      margin: 0.5rem 0;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      font-size: 1rem;
+    }
+
+    .login-box button {
+      margin-top: 1rem;
+      width: 100%;
+    }
+
+    .back-btn {
+      margin-top: 1rem;
+      background: #6b7280;
+    }
+
+    .back-btn:hover {
+      background: #4b5563;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Landing Page -->
+  <div id="landing-page">
+    <header>
+      <h1>ART Clothing</h1>
+      <nav>
+        <a href="#">Home</a>
+        <a href="#">Features</a>
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <h2>Welcome to ART Clothing</h2>
+      <p>Wear confidence. Timeless style, effortless comfort</p>
+      <button class="btn" onclick="showLogin()">Get Started</button>
+    </section>
+
+    <section class="features">
+      <div class="feature">
+        <h3>🚀 Fast Delivery</h3>
+        <p>Fashion at your door, right on time.</p>
+      </div>
+      <div class="feature">
+        <h3>⚡Styles</h3>
+        <p>Fashion for every generation.</p>
+      </div>
+      <div class="feature">
+        <h3>🔄 Easy Returns</h3>
+        <p>Love it or return it, hassle-free.</p>
+      </div>
+    </section>
+
+    <footer>
+      <p>© 2025 ARC Clothing. All rights reserved.</p>
+    </footer>
+  </div>
+
+  <!-- Login Page -->
+  <div id="login-page" class="login-page">
+    <div class="login-box">
+      <h2>ART</h2>
+      <form>
+        <input type="text" placeholder="Email address or mobile number" required />
+        <input type="password" placeholder="Password" required />
+        <button type="submit" class="btn">Sign up</button>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    function showLogin() {
+      document.getElementById("landing-page").style.display = "none";
+      document.getElementById("login-page").style.display = "flex";
+    }
+
+    function showLanding() {
+      document.getElementById("login-page").style.display = "none";
+      document.getElementById("landing-page").style.display = "block";
+    }
+  </script>
+
+</body>
+</html>
